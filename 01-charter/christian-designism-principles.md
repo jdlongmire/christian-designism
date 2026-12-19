@@ -10,6 +10,26 @@
 
 Christian Designism acknowledges both special divine intervention and natural processes as means through which God creates, sustains, governs, and accomplishes His purposes in physical reality. Natural processes express the regularity of God's providential governance; special interventions express His sovereign freedom to act beyond ordinary regularities. Both remain grounded in the Logos (John 1:1–3; Colossians 1:16–17; Hebrews 1:3).
 
+### The God of the System Thesis
+
+> God is the God of the system, the God who establishes, sustains, and reveals the system, and the God who extraordinarily intervenes within the system.
+
+The system is the whole created order, including its creatures, relations, regularities and history. God has no need of anything He has made (Acts 17:24–25). All things came into being through the Son and hold together in Him (Colossians 1:16–17). The Creator remains distinct from His creation and continuously active within it.
+
+Consider two accounts of wine. In Psalm 104:14–15 God causes plants to grow, people cultivate the land and wine gladdens the heart. At Cana the servants fill jars with water and the master of the feast tastes wine. John identifies the event as a sign through which Jesus manifested His glory (John 2:1–11). Learning how grapes ripen deepens our understanding of the first account. What warrants the extraordinary claim in the second is John's testimony. An unanswered question about viticulture could never supply that warrant.
+
+**What God reveals.** The heavens declare His glory (Psalm 19:1–6). God also speaks in words and has spoken definitively in His Son (Hebrews 1:1–3). In saying that God reveals the system, we affirm that He makes His works knowable and tells us truths about their origin, purpose and history. The disclosure is real and partial. A reader's proposed physical mechanism still requires evidence.
+
+Five consequences follow for Christian Designism.
+
+1. **Divine independence.** God depends on no created condition for His existence or power to act.
+2. **Creational dependence.** The order God established continues to depend on Him. Created causes have real effects within His providence.
+3. **Revelatory authority.** What God discloses governs our account of His works. Interpreters must distinguish the text from their inferences.
+4. **Limits of reconstruction.** Ordinary regularities support historical inference. Extending them across a proposed act of creation or intervention requires an argument about which conditions persisted.
+5. **Explanatory compatibility.** A successful account of a physical process leaves divine agency intact. It can still disprove a specific claim that the process could not have produced an effect.
+
+This thesis summarizes the commitments above. It adds no numbered hard-core commitment and settles no disputed chronology or physical model.
+
 ## The history model
 
 Christian Designism holds to special and natural mechanisms within a single history model of five epochs:
