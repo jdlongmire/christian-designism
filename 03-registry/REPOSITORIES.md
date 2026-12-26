@@ -37,6 +37,8 @@
 
 ## Presentation and media
 
+oddXian is the programme's publishing and media identity, registered under the Biblical Christian Designism federated head by JD Longmire's direction of 2026-12-26. It is carried by oddxian.com and the repositories below: oddxian-apologetics (apologetics research and development, Illustrated Systematics, and Apologetics Illustrated), oddxian-shorts (short-form narrated video), oddXian (article archive), and skepticat (infographic series). Registration is governance and index placement only: no content moves between repositories, no publication pipeline changes, and doctrine and publication approval remain JD Longmire's, including for Illustrated Systematics. Repository content, GitHub Pages sites, and domains are unchanged by this registration.
+
 | Repository | Branch | Visibility | Role | Status |
 |---|---|---|---|---|
 | [oddxian-apologetics](https://github.com/jdlongmire/oddxian-apologetics) | main | public | Home of Illustrated Systematics (25 doctrine volumes plus frontispiece, published as volumes are approved) and Apologetics Illustrated. | Active |
