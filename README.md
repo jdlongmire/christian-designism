@@ -1,4 +1,6 @@
-# Christian Designism
+# Biblical Christian Designism
+
+Renamed in place from `jdlongmire/christian-designism` on 2026-12-26; repository identity, history, and registers are unchanged, and the old route redirects here.
 
 **A research programme governed by biblical historical claims, held to Lakatosian criteria.**
 

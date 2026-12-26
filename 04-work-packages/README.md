@@ -1,4 +1,4 @@
-# Christian Designism work register
+# Biblical Christian Designism work register
 
 This register is the repository front-door index for governed work in this repository. Individual work-package artifacts own detailed scope, evidence, verification, and disposition. Where a `package.yaml` exists, it owns machine-readable current package state.
 

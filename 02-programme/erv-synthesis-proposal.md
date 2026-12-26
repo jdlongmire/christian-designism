@@ -37,7 +37,7 @@ Lifting the firewall cannot be undone. Whether the two efforts converged without
 **Draft request to grok (not sent):**
 
 > **Requested outcome:** Score two ERV efforts against the attached rubric R1–R8 and report in one document, publishing every item including those unfavourable to either.
-> **Inputs:** `jdlongmire/christian-designism` at `<commit>`; the DFM repository at `<commit>` (WP-038, WP-033); the rubric and disclosure log in `02-programme/parallel-erv-comparison.md` and `05-lines/genetics.md`.
+> **Inputs:** `jdlongmire/biblical-christian-designism` at `<commit>`; the DFM repository at `<commit>` (WP-038, WP-033); the rubric and disclosure log in `02-programme/parallel-erv-comparison.md` and `05-lines/genetics.md`.
 > **Also report:** where the two efforts reached the same position independently, where they differ, and whether any similarity is explained by a logged disclosure.
 > **Constraints:** use only the pinned inputs; do not consult either programme's agents; state what you could not assess.
 > **Decision gate:** JD adjudicates. Advisory only.

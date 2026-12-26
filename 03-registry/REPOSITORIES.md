@@ -1,14 +1,14 @@
 # Repository Index
 
-**Status:** Maintained index of the Christian Designism programme's repositories. Verified against GitHub on 2026-11-23. When a repository's role or home changes, update this index in the same change.
+**Status:** Maintained index of the Biblical Christian Designism programme's repositories. Verified against GitHub on 2026-12-26. When a repository's role or home changes, update this index in the same change.
 
-**Scope:** every repository carrying Christian Designism programme work: the governing layer, the programme homes, the disciplinary research lines, the book collaboration, and the presentation line. The ztype repositories are excluded by JD Longmire's direction; they are the Logic Field Theory line, not Designism. The one ztype-adjacent repository is named under Exclusions so the boundary is explicit.
+**Scope:** every repository carrying Biblical Christian Designism programme work: the governing layer, the programme homes, the disciplinary research lines, the book collaboration, and the presentation line. The ztype repositories are excluded by JD Longmire's direction; they are the Logic Field Theory line, not Designism. The one ztype-adjacent repository is named under Exclusions so the boundary is explicit.
 
 ## Governing layer
 
 | Repository | Branch | Visibility | Role |
 |---|---|---|---|
-| [christian-designism](https://github.com/jdlongmire/christian-designism) | main | public | This repository. The programme's governing layer: charter, numbered hard core, registers (predictions, auxiliaries, falsifiers, advancement), disciplinary-line pointers, and the principles statement of record (01-charter/christian-designism-principles.md). Model-level work lives in the repositories below, never duplicated here. |
+| [biblical-christian-designism](https://github.com/jdlongmire/biblical-christian-designism) | main | public | This repository. The programme's governing layer: charter, numbered hard core, registers (predictions, auxiliaries, falsifiers, advancement), disciplinary-line pointers, and the principles statement of record (01-charter/christian-designism-principles.md). Model-level work lives in the repositories below, never duplicated here. |
 
 ## Programme homes and core framework
 
@@ -43,6 +43,18 @@
 | [oddxian-shorts](https://github.com/jdlongmire/oddxian-shorts) | main | private | Narrated-video factory rendering Illustrated Systematics plates into short-form video. | Active |
 | [skepticat](https://github.com/jdlongmire/skepticat) | main | public | SkeptiCat: 34 Christian Designist apologetics infographics, gallery live at jdlongmire.github.io/skepticat. | Dormant since 2026-06-19 |
 | [oddXian](https://github.com/jdlongmire/oddXian) | main | public | oddXian article archive. | Last pushed 2026-10-09 |
+
+## Related federated identities
+
+These are related research identities reconciled against live GitHub records on 2026-12-26. They are not additional programme repositories in the index above, and listing them here creates no governance claim over them.
+
+| Identity | Canonical location | Relationship |
+|---|---|---|
+| Biblical Christian Designism (BCD), the federated head | [jdlongmire/biblical-christian-designism](https://github.com/jdlongmire/biblical-christian-designism), repository ID 1320035873, main, public; site designism.thinxai.net | This repository, renamed in place from jdlongmire/christian-designism on 2026-12-26. The old route redirects to the same repository ID and must not be recreated. |
+| Biblical World Model (BWM) | [jdlongmire/biblical-worldmodel](https://github.com/jdlongmire/biblical-worldmodel), repository ID 1365991416, main, public; site worldmodel.thinxai.net | Programme home listed above, working under this governing layer. |
+| Triadic Reality Theory (TRT) | [jdlongmire/triadic-reality-theory](https://github.com/jdlongmire/triadic-reality-theory), repository ID 1280340526, main, public; site jdlongmire.github.io/triadic-reality-theory | Foundational-ontology research programme. The separate ztype-triadic-reality-theory-v2 repository (ID 1468214735) is archived and is not the canonical TRT location. |
+| Scientific Designism (SD) | [jdlongmire/scientific-designism](https://github.com/jdlongmire/scientific-designism), repository ID 1504072825, main, public; site scientificdesignism.org | Independent journal for design-grounded inquiry. It is a publication venue, not a programme repository. |
+| Necessity Argument Against Naturalism (NAAN) | Section 2 of [The Naturalist Trilemma](https://github.com/jdlongmire/oddxian-apologetics/blob/main/arguments-frameworks/the-naturalist-trilemma.md) in jdlongmire/oddxian-apologetics (repository ID 1097797333, main, public) | NAAN is an argument inside that document, not a standalone repository or file. |
 
 ## Relationships in one pass
 

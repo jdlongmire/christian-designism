@@ -21,11 +21,11 @@ The immediate objective is to create one experiment in which CSH can genuinely l
 
 ### 2.1 Governing repository
 
-This work package belongs in `jdlongmire/christian-designism` because CSH is a methodological Designism research proposal requiring explicit prediction, auxiliary, falsifier, and advancement discipline.
+This work package belongs in `jdlongmire/biblical-christian-designism` because CSH is a methodological Designism research proposal requiring explicit prediction, auxiliary, falsifier, and advancement discipline.
 
 ### 2.2 Repository of record
 
-The Christian Designism repository is a governing layer and should not become the substantive CSH model repository. Establish a dedicated CSH repository of record before accumulating code, datasets, calculations, or papers.
+The Biblical Christian Designism repository is a governing layer and should not become the substantive CSH model repository. Establish a dedicated CSH repository of record before accumulating code, datasets, calculations, or papers.
 
 Recommended relationship:
 
@@ -312,7 +312,7 @@ LRT/TRT may supply philosophical context. Their truth must not be made dependent
 - [ ] Define negative controls and anti-tuning tests.
 - [ ] Define quantitative success/null/adverse criteria.
 - [ ] Establish null-result retention policy.
-- [ ] Add a CSH pointer/status entry to Christian Designism once the repository of record exists.
+- [ ] Add a CSH pointer/status entry to Biblical Christian Designism once the repository of record exists.
 - [ ] Evaluate whether BWM should expose CSH only as an associated-programme link.
 - [ ] Defer GUT/generation work pending model-class definition.
 - [ ] Quarantine modified-Born-rule work from the core empirical programme.

@@ -1,10 +1,10 @@
 # Lines and Repositories
 
-Programme work is carried in disciplinary lines, each with a repository of record, and in a small estate of related repositories. The index of record is [03-registry/REPOSITORIES.md](https://github.com/jdlongmire/christian-designism/blob/main/03-registry/REPOSITORIES.md), which lists all fifteen repositories by tier; this page summarizes the structure.
+Programme work is carried in disciplinary lines, each with a repository of record, and in a small estate of related repositories. The index of record is [03-registry/REPOSITORIES.md](https://github.com/jdlongmire/biblical-christian-designism/blob/main/03-registry/REPOSITORIES.md), which lists all fifteen repositories by tier; this page summarizes the structure.
 
 ## Governing layer
 
-- [christian-designism](https://github.com/jdlongmire/christian-designism): this programme's charter, hard core, registers, lines, and work packages.
+- [biblical-christian-designism](https://github.com/jdlongmire/biblical-christian-designism): this programme's charter, hard core, registers, lines, and work packages.
 
 ## Homes and framework
 

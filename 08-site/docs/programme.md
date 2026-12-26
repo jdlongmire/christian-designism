@@ -1,18 +1,18 @@
 # The Programme
 
-Christian Designism is structured as a Lakatosian research programme: a hard core held immune by methodological decision, a protective belt of auxiliaries that can be revised under pressure, and a register of predictions and falsifiers that decides whether the programme is advancing or degenerating.
+Biblical Christian Designism is structured as a Lakatosian research programme: a hard core held immune by methodological decision, a protective belt of auxiliaries that can be revised under pressure, and a register of predictions and falsifiers that decides whether the programme is advancing or degenerating.
 
 ## The charter
 
-[Consilience Is Not Consensus](https://github.com/jdlongmire/christian-designism/blob/main/01-charter/consilience-is-not-consensus.md) (v1.2) is the programme's charter. It sets the founding argument, the standards the programme accepts for itself, and the conditions under which its claims to standing lapse.
+[Consilience Is Not Consensus](https://github.com/jdlongmire/biblical-christian-designism/blob/main/01-charter/consilience-is-not-consensus.md) (v1.2) is the programme's charter. It sets the founding argument, the standards the programme accepts for itself, and the conditions under which its claims to standing lapse.
 
 ## The principles
 
-The [principles statement](https://github.com/jdlongmire/christian-designism/blob/main/01-charter/christian-designism-principles.md) is the accepted foundational formulation: revelational and historical foundations, divine agency and natural processes, the five-epoch history model, and the programmatic consequences that follow.
+The [principles statement](https://github.com/jdlongmire/biblical-christian-designism/blob/main/01-charter/christian-designism-principles.md) is the accepted foundational formulation: revelational and historical foundations, divine agency and natural processes, the five-epoch history model, and the programmatic consequences that follow.
 
 ## The hard core
 
-The [hard core](https://github.com/jdlongmire/christian-designism/blob/main/02-programme/hard-core.md) carries eleven commitments in two parts.
+The [hard core](https://github.com/jdlongmire/biblical-christian-designism/blob/main/02-programme/hard-core.md) carries eleven commitments in two parts.
 
 Part I is epistemological:
 

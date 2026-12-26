@@ -1,4 +1,4 @@
-name: Publish Christian Designism
+name: Publish Biblical Christian Designism
 on:
   push:
     branches: [main]

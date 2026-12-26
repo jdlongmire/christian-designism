@@ -14,7 +14,7 @@ An explanatory model of the endogenous retrovirus (ERV) record within a designis
 
 | | Programme A | Programme B |
 |---|---|---|
-| Repository | `jdlongmire/christian-designism` | `jdlongmire/designed-functional-maturity` |
+| Repository | `jdlongmire/biblical-christian-designism` | `jdlongmire/designed-functional-maturity` |
 | Pinned commit | `<FILL IN>` | `<FILL IN>` |
 | Where to look | `03-registry/`, `06-issues/`, `02-programme/`, `05-lines/genetics.md` | work packages WP-038 and WP-033 |
 
