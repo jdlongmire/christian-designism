@@ -2,7 +2,7 @@
 
 **Status:** Maintained index of the Biblical Christian Designism programme's repositories. Verified against GitHub on 2026-12-26. When a repository's role or home changes, update this index in the same change.
 
-**Scope:** every repository carrying Biblical Christian Designism programme work: the governing layer, the programme homes, the disciplinary research lines, the book collaboration, and the presentation line. The ztype repositories are excluded by JD Longmire's direction; they are the Logic Field Theory line, not Designism. The one ztype-adjacent repository is named under Exclusions so the boundary is explicit.
+**Scope:** every repository carrying Biblical Christian Designism programme work: the governing layer, the programme homes, the disciplinary research lines, the book collaboration, and the oddXian publishing and media line, which sits under this federated head (JD Longmire direction, 2026-12-26). The ztype repositories are excluded by JD Longmire's direction; they are the Logic Field Theory line, not Designism. The one ztype-adjacent repository is named under Exclusions so the boundary is explicit.
 
 ## Governing layer
 
