@@ -2,7 +2,7 @@
 
 **Status:** Maintained index of the Biblical Christian Designism programme's repositories. Verified against GitHub on 2026-12-26. When a repository's role or home changes, update this index in the same change.
 
-**Scope:** every repository carrying Biblical Christian Designism programme work: the governing layer, the programme homes, the disciplinary research lines, the book collaboration, and the presentation line. The ztype repositories are excluded by JD Longmire's direction; they are the Logic Field Theory line, not Designism. The one ztype-adjacent repository is named under Exclusions so the boundary is explicit.
+**Scope:** every repository carrying Biblical Christian Designism programme work: the governing layer, the programme homes, the disciplinary research lines, the book collaboration, and the oddXian publishing and media line, which sits under this federated head (JD Longmire direction, 2026-12-26). The ztype repositories are excluded by JD Longmire's direction; they are the Logic Field Theory line, not Designism. The one ztype-adjacent repository is named under Exclusions so the boundary is explicit.
 
 ## Governing layer
 
@@ -37,12 +37,14 @@
 
 ## Presentation and media
 
+oddXian is the programme's publishing and media identity, registered under the Biblical Christian Designism federated head by JD Longmire's direction of 2026-12-26. It is carried by oddxian.com and the repositories below: oddxian-apologetics (apologetics research and development, Illustrated Systematics, and Apologetics Illustrated), oddxian-shorts (short-form narrated video), oddXian (article archive), and skepticat (infographic series). Registration is governance and index placement only: no content moves between repositories, no publication pipeline changes, and doctrine and publication approval remain JD Longmire's, including for Illustrated Systematics. Repository content, GitHub Pages sites, and domains are unchanged by this registration.
+
 | Repository | Branch | Visibility | Role | Status |
 |---|---|---|---|---|
-| [oddxian-apologetics](https://github.com/jdlongmire/oddxian-apologetics) | main | public | Home of Illustrated Systematics (25 doctrine volumes plus frontispiece, published as volumes are approved) and Apologetics Illustrated. | Active |
-| [oddxian-shorts](https://github.com/jdlongmire/oddxian-shorts) | main | private | Narrated-video factory rendering Illustrated Systematics plates into short-form video. | Active |
+| [oddxian-apologetics](https://github.com/jdlongmire/oddxian-apologetics) | main | public | Home of Illustrated Systematics (25 doctrine volumes plus frontispiece, published as volumes are approved) and Apologetics Illustrated. Public website oddxian.com; GitHub Pages at jdlongmire.github.io/oddxian-apologetics. | Active |
+| [oddxian-shorts](https://github.com/jdlongmire/oddxian-shorts) | main | private | Narrated-video factory rendering oddXian content, including Illustrated Systematics plates, into short-form video. | Active |
 | [skepticat](https://github.com/jdlongmire/skepticat) | main | public | SkeptiCat: 34 Christian Designist apologetics infographics, gallery live at jdlongmire.github.io/skepticat. | Dormant since 2026-06-19 |
-| [oddXian](https://github.com/jdlongmire/oddXian) | main | public | oddXian article archive. | Last pushed 2026-10-09 |
+| [oddXian](https://github.com/jdlongmire/oddXian) | main | public | oddXian article archive: public articles, essays, and reflections, pointing readers to oddxian.com for finished works and long-form publications. | Last pushed 2026-10-09 |
 
 ## Related federated identities
 
@@ -61,7 +63,7 @@ These are related research identities reconciled against live GitHub records on 
 - This repository governs; the disciplinary repositories hold the model work and point back here for charter, hard core, and registers.
 - DFM is a programme inside the Biblical World Model and stands under this governing layer; ERV Design Model applies DFM and is primary for ERV questions.
 - Post-Flood Diversity consumes the Flood from the geology repository of record.
-- Illustrated Systematics lives in oddxian-apologetics; oddxian-shorts renders its plates to video.
+- oddXian publishing and media sits under this federated head. Illustrated Systematics lives in oddxian-apologetics; oddxian-shorts renders its plates to video. Registration changes governance and index placement only, not content, pipelines, Pages, domains, doctrine, or publication approval.
 - The book bridge serves the book repository only; it is not a programme repository.
 
 ## Exclusions

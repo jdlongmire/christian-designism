@@ -24,4 +24,4 @@ The Adam, Eden, and Fall lines (epochs 2 and 3) work through the biblical-worldm
 
 ## Presentation
 
-The illustrated and apologetics work publishes from [oddxian-apologetics](https://github.com/jdlongmire/oddxian-apologetics) and the biblical-worldmodel site at [worldmodel.thinxai.net](https://worldmodel.thinxai.net/).
+oddXian, the programme's publishing and media identity under the Biblical Christian Designism federated head, publishes from [oddxian.com](https://oddxian.com) and [oddxian-apologetics](https://github.com/jdlongmire/oddxian-apologetics), with short-form video from oddxian-shorts. The illustrated work also publishes from the biblical-worldmodel site at [worldmodel.thinxai.net](https://worldmodel.thinxai.net/).
