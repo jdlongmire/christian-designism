@@ -119,3 +119,38 @@ Six entries. **One at `REGISTERED`** ([P-006](#p-006--h2b-exogenization-test-e5-
 This is the honest state of the programme at repository creation, and recording it is the point of the instrument. Charter §7 claims the programme "has produced testable content" and "has recorded some corroborations." Both claims are defensible in substance and neither is yet enforceable through this registry. Charter §9 makes registered-prediction failure a condition of abandonment, which is unenforceable while the register is empty of registered predictions.
 
 Closing P-001 and P-002 to `REGISTERED` is the highest-value near-term work in the programme, ahead of any new disciplinary content.
+
+
+---
+
+## P-007 – Terrestrial biological exclusivity (TBE-1)
+
+| Field | Value |
+|---|---|
+| **Line** | Astrobiology / Christian Designism |
+| **Status** | `DRAFT` |
+| **Author commitment recorded** | 2026-12-26 |
+| **Claim** | No independently originating extraterrestrial biological life as expressed on Earth will ever be discovered, including microbial life. |
+| **Falsifier** | Independently replicated evidence of extant or extinct extraterrestrial cellular or functionally comparable biological life, with convergent evidence of biological organization and indigenous origin, excluding terrestrial contamination, transport and plausible abiotic alternatives. An unconfirmed biosignature alone is insufficient. |
+| **Resolution date** | Not set; universal negative cannot be conclusively resolved by finite nondetection. Bounded survey protocol and date require author approval. |
+| **Novelty at registration** | Pending formal registration; prospective discoveries only, no credit for prior nondetections. |
+| **Grounding** | Genesis 1; Isaiah 45:18; Psalm 115:16. Exclusivity is a programme inference, not an explicit scriptural assertion. Habitability, organic chemistry and transported terrestrial organisms are not counterexamples. |
+| **Related source** | [SRC-0001](../09-research/sources/interviews/brian-greene/source.md), contextual case study; not evidence of exclusivity. |
+
+## P-008 – Terrestrial intelligent biological exclusivity (TBE-2)
+
+| Field | Value |
+|---|---|
+| **Line** | Astrobiology / SETI |
+| **Status** | `DRAFT` |
+| **Author commitment recorded** | 2026-12-26 |
+| **Claim** | No independently originating extraterrestrial intelligent biological life will ever be discovered. |
+| **Falsifier** | Independently verified evidence of indigenous extraterrestrial biological agents exhibiting intelligence, or technosignatures with independently established extraterrestrial intelligent biological origin. Exclude human-derived technology, colonization, contamination and plausible non-agent explanations. |
+| **Resolution date** | Not set; bounded search protocol and date require author approval. |
+| **Novelty at registration** | Pending formal registration; prospective discoveries only. |
+| **Grounding** | Genesis 1:26–28; Psalm 8:3–8. Humanity's distinctive stewardship is explicit; extraterrestrial exclusivity is an inference. |
+| **Dependency** | P-007 entails P-008 within the defined biological scope. Do not double-count corroboration. Angelic beings and human-derived AI are outside scope. |
+
+## Standing update (2026-12-26)
+
+Eight entries: one REGISTERED, seven DRAFT. Prior standing assessment above retained as historical record. Both TBE claims are vulnerable to positive counterevidence at any time. Finite nondetection is not universal confirmation. A bounded protocol must specify search domain, sensitivity, coverage, adjudication date, independent verification and inconclusive outcomes before registration. Naturalism permits extraterrestrial life but does not entail it; comparative evidential weight requires explicit rival expectations. No hard-core amendment is made.
