@@ -41,7 +41,7 @@ oddXian is the programme's publishing and media identity, registered under the B
 
 | Repository | Branch | Visibility | Role | Status |
 |---|---|---|---|---|
-| [oddxian-apologetics](https://github.com/jdlongmire/oddxian-apologetics) | main | public | Home of Illustrated Systematics (25 doctrine volumes plus frontispiece, published as volumes are approved) and Apologetics Illustrated. | Active |
+| [oddxian-apologetics](https://github.com/jdlongmire/oddxian-apologetics) | main | public | Home of Illustrated Systematics (25 doctrine volumes plus frontispiece, published as volumes are approved) and Apologetics Illustrated. Public website oddxian.com; GitHub Pages at jdlongmire.github.io/oddxian-apologetics. | Active |
 | [oddxian-shorts](https://github.com/jdlongmire/oddxian-shorts) | main | private | Narrated-video factory rendering Illustrated Systematics plates into short-form video. | Active |
 | [skepticat](https://github.com/jdlongmire/skepticat) | main | public | SkeptiCat: 34 Christian Designist apologetics infographics, gallery live at jdlongmire.github.io/skepticat. | Dormant since 2026-06-19 |
 | [oddXian](https://github.com/jdlongmire/oddXian) | main | public | oddXian article archive. | Last pushed 2026-10-09 |
