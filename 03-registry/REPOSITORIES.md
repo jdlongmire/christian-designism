@@ -63,7 +63,7 @@ These are related research identities reconciled against live GitHub records on 
 - This repository governs; the disciplinary repositories hold the model work and point back here for charter, hard core, and registers.
 - DFM is a programme inside the Biblical World Model and stands under this governing layer; ERV Design Model applies DFM and is primary for ERV questions.
 - Post-Flood Diversity consumes the Flood from the geology repository of record.
-- Illustrated Systematics lives in oddxian-apologetics; oddxian-shorts renders its plates to video.
+- oddXian publishing and media sits under this federated head. Illustrated Systematics lives in oddxian-apologetics; oddxian-shorts renders its plates to video. Registration changes governance and index placement only, not content, pipelines, Pages, domains, doctrine, or publication approval.
 - The book bridge serves the book repository only; it is not a programme repository.
 
 ## Exclusions
