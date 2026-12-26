@@ -1,12 +1,12 @@
-# Christian Designism
+# Biblical Christian Designism
 
 **A research programme governed by biblical historical claims, held to Lakatosian criteria.**
 
-This site is the public front door of the programme. The documents of record live in the [governing repository](https://github.com/jdlongmire/christian-designism); this site presents the framework and points to them.
+This site is the public front door of the programme. The documents of record live in the [governing repository](https://github.com/jdlongmire/biblical-christian-designism); this site presents the framework and points to them.
 
 ## The claim, and what it is not
 
-The programme's founding argument is that the assertion "there is no scientific path to a young universe" conflates two distinct propositions: that the evidence, read inside the reigning framework, supports an old universe, and that no rival framework could read the same evidence differently. The charter, [Consilience Is Not Consensus](https://github.com/jdlongmire/christian-designism/blob/main/01-charter/consilience-is-not-consensus.md), argues that consilience is framework-relative: what counts as a converging line of evidence depends on the auxiliaries a framework brings to the data. Establishing that narrow point does not establish that this programme currently exhibits greater consilience than its rivals. It establishes that the contest is between frameworks, and must be judged as one.
+The programme's founding argument is that the assertion "there is no scientific path to a young universe" conflates two distinct propositions: that the evidence, read inside the reigning framework, supports an old universe, and that no rival framework could read the same evidence differently. The charter, [Consilience Is Not Consensus](https://github.com/jdlongmire/biblical-christian-designism/blob/main/01-charter/consilience-is-not-consensus.md), argues that consilience is framework-relative: what counts as a converging line of evidence depends on the auxiliaries a framework brings to the data. Establishing that narrow point does not establish that this programme currently exhibits greater consilience than its rivals. It establishes that the contest is between frameworks, and must be judged as one.
 
 ## The history model
 
@@ -18,7 +18,7 @@ Designism holds to special and natural mechanisms within a history model of five
 4. **Global flood.** The impact of the worldwide flood on that corrupted order.
 5. **Post-flood.** Ordinary processes and special interventions afterwards.
 
-The full statement, with its mapping to the hard core, is the [principles document of record](https://github.com/jdlongmire/christian-designism/blob/main/01-charter/christian-designism-principles.md).
+The full statement, with its mapping to the hard core, is the [principles document of record](https://github.com/jdlongmire/biblical-christian-designism/blob/main/01-charter/christian-designism-principles.md).
 
 ## Where the programme honestly stands
 

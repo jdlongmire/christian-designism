@@ -10,7 +10,7 @@
 
 | | Programme A | Programme B |
 |---|---|---|
-| Home | `jdlongmire/christian-designism`, genetics line, ERV sub-line | `jdlongmire/designed-functional-maturity`, WP-038 |
+| Home | `jdlongmire/biblical-christian-designism`, genetics line, ERV sub-line | `jdlongmire/designed-functional-maturity`, WP-038 |
 | Execution | JD with Claude (claude.ai research session) | thinx-muse, from a thinx-gpt handoff, under JD |
 | Started | 2026-11-15 (first registration) | 2026-11-15 (WP intake) |
 

@@ -1,8 +1,8 @@
-site_name: Christian Designism
+site_name: Biblical Christian Designism
 site_description: A research programme governed by biblical historical claims, held to Lakatosian criteria.
 site_url: https://designism.thinxai.net/
-repo_url: https://github.com/jdlongmire/christian-designism
-repo_name: christian-designism
+repo_url: https://github.com/jdlongmire/biblical-christian-designism
+repo_name: biblical-christian-designism
 docs_dir: docs
 theme:
   name: material
